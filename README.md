@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vardan-dagar/vardan-dagar/refs/heads/main/banner.png" alt="Banner" width="100%">
+</p>
 <div align="center">
 
 # 👋 Hey, I'm **Vardan Dagar**

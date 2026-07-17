@@ -1,67 +1,92 @@
-# <div align="center">👋 Hi, I'm **Vardan Dagar**</div>
-
 <div align="center">
 
-### 🚀 B.Tech CSE (AI & ML) • 3rd Year Student • MIET
+# 👋 Hey, I'm **Vardan Dagar**
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+%26+ML+Enthusiast;Flutter+%26+Software+Developer;Learning+Something+New+Every+Day;Building+Projects+That+Make+an+Impact" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=B.Tech+CSE+(AI+%26+ML)+Student;Python+%7C+Java+%7C+DSA;Machine+Learning+Explorer;Deep+Learning+Enthusiast;Always+Learning+Something+New+%F0%9F%9A%80"/>
+
+<img src="https://komarev.com/ghpvc/?username=vardan-dagar&style=for-the-badge&color=58A6FF"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-🎓 **B.Tech in Computer Science Engineering (AI & ML)** at **MIET**
+```yaml
+Name      : Vardan Dagar
+Education : B.Tech CSE (AI & ML)
+College   : MIET
+Year      : 3rd Year
 
-💡 Passionate about Artificial Intelligence, Machine Learning and Software Development.
+Currently Learning:
+  - Python
+  - Java
+  - Data Structures & Algorithms
+  - Machine Learning
+  - Deep Learning
 
-🌱 Currently focused on improving my programming, problem-solving and AI skills.
-
-✨ I enjoy building real-world projects while continuously exploring new technologies.
+Mission:
+  Build impactful software and AI-powered applications while
+  continuously improving problem-solving skills.
+```
 
 ---
 
-## 📚 Currently Learning
+# ⚡ Tech Stack
 
 <div align="center">
 
-| 💻 Programming | 🧠 AI            | ⚙️ Core CS                   |
-| -------------- | ---------------- | ---------------------------- |
-| Python         | Machine Learning | Data Structures & Algorithms |
-| Java           | Deep Learning    | Problem Solving              |
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp"/>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+### Currently Exploring
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
 
 </div>
 
 ---
 
-## 🛠 Tech Stack
+# 📚 Learning Journey
 
-<div align="center">
+```text
+Python              ██████████░░░░░ 70%
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,git,github,vscode&perline=6" />
+Java                ████████░░░░░░░ 60%
 
-</div>
+DSA                 ███████░░░░░░░░ 55%
 
----
+Machine Learning    █████░░░░░░░░░░ 40%
 
-## 🎯 Goals
-
-* 🔥 Master Data Structures & Algorithms
-* 🤖 Build AI & Machine Learning Projects
-* 📱 Develop Production Ready Applications
-* 🌍 Contribute to Open Source
-* 🚀 Keep Learning & Keep Building
+Deep Learning       ███░░░░░░░░░░░░ 25%
+```
 
 ---
 
-## 📈 GitHub Analytics
+# 🎯 2026 Goals
+
+* ✅ Master Python
+* ✅ Become strong in Java
+* ✅ Solve 500+ DSA Problems
+* ✅ Build AI Projects
+* ✅ Learn Deep Learning
+* ✅ Contribute to Open Source
+* ✅ Land a Software Engineering Internship
+
+---
+
+# 📈 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vardan-dagar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=vardan-dagar&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vardan-dagar&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vardan-dagar&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -75,17 +100,17 @@
 
 ---
 
-## 🏆 GitHub Trophies
+# 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=vardan-dagar&theme=tokyonight&no-frame=true&row=1&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=vardan-dagar&theme=tokyonight&no-frame=true&margin-w=15"/>
 
 </div>
 
 ---
 
-## 📊 Contribution Graph
+# 📊 Contribution Graph
 
 <div align="center">
 
@@ -95,17 +120,28 @@
 
 ---
 
-## 💬 Quote
+# 🌟 Featured Projects
+
+> Coming Soon...
+
+* 🤖 AI & Machine Learning Projects
+* 📱 Java Applications
+* 🧠 DSA Practice Repository
+* 🚀 Open Source Contributions
+
+---
+
+# 💡 Random Dev Quote
 
 <div align="center">
 
-> **"Success doesn't come from what you know, it comes from what you build." 🚀**
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+# 🌐 Connect With Me
 
 <div align="center">
 
@@ -113,13 +149,13 @@
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-  
+   
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/vardan-dagar">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-  
+   
 
 <a href="mailto:vardandagar21@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
@@ -131,20 +167,8 @@
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+## ⚡ "Dream Big. Build Bigger."
 
-<img src="https://komarev.com/ghpvc/?username=vardan-dagar&style=for-the-badge&color=0e75b6"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=120&section=footer"/>
 
 </div>
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
